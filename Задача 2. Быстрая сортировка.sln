@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Задача 2. Быстрая сортировка", "Задача 2. Быстрая сортировка.vcxproj", "{C65ADF02-D31A-49FD-AF7E-D1681AB3DB3E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C65ADF02-D31A-49FD-AF7E-D1681AB3DB3E}.Debug|x64.ActiveCfg = Debug|x64
+		{C65ADF02-D31A-49FD-AF7E-D1681AB3DB3E}.Debug|x64.Build.0 = Debug|x64
+		{C65ADF02-D31A-49FD-AF7E-D1681AB3DB3E}.Debug|x86.ActiveCfg = Debug|Win32
+		{C65ADF02-D31A-49FD-AF7E-D1681AB3DB3E}.Debug|x86.Build.0 = Debug|Win32
+		{C65ADF02-D31A-49FD-AF7E-D1681AB3DB3E}.Release|x64.ActiveCfg = Release|x64
+		{C65ADF02-D31A-49FD-AF7E-D1681AB3DB3E}.Release|x64.Build.0 = Release|x64
+		{C65ADF02-D31A-49FD-AF7E-D1681AB3DB3E}.Release|x86.ActiveCfg = Release|Win32
+		{C65ADF02-D31A-49FD-AF7E-D1681AB3DB3E}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E6650B4-9957-4663-82D1-B15CACD65C23}
+	EndGlobalSection
+EndGlobal
